@@ -1,3 +1,4 @@
+pub mod quant;
 use std::fmt;
 use std::fs::File;
 use std::io::{self, BufReader, Read};
