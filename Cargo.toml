@@ -1,0 +1,17 @@
+[package]
+name = "gguf_inspector"
+version = "0.1.0"
+edition = "2021"
+description = "Fast GGUF model header, tensor, and RAM estimator library with CLI and PyO3 Python bindings"
+license = "MIT"
+repository = "https://github.com/sazalo101/gguf_inspector"
+readme = "README.md"
+keywords = ["gguf", "llm", "quantization", "ai", "pyo3"]
+categories = ["command-line-utilities", "science"]
+
+[lib]
+name = "gguf_inspector"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = "0.30.1"
