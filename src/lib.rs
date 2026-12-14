@@ -1,3 +1,4 @@
+pub mod transformer;
 pub mod quant;
 use std::fmt;
 use std::fs::File;
