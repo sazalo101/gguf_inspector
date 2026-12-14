@@ -1,6 +1,6 @@
 [package]
 name = "gguf_inspector"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Fast GGUF model header, tensor, and RAM estimator library with CLI and PyO3 Python bindings"
 license = "MIT"
